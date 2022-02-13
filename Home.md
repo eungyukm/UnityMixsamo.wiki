@@ -1,4 +1,4 @@
 목차
 =======    
-01. Interface란?
+01. Mixsamo란?
 02. 
